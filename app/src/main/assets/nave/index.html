@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:">
+<title>Nave</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header id="top">
+  <form id="address" role="search">
+    <span id="lock" class="lead"></span>
+    <input id="url" type="text" inputmode="url" enterkeyhint="go" autocomplete="off" autocapitalize="off"
+      spellcheck="false" placeholder="Search or enter address" aria-label="Address or search">
+    <button type="button" id="reload" class="icon"></button>
+    <button type="button" id="star" class="icon" aria-label="Bookmark this page"></button>
+  </form>
+  <form id="findbar" hidden>
+    <input id="findText" type="search" placeholder="Find in page" aria-label="Find in page" autocomplete="off">
+    <span id="findCount" aria-live="polite"></span>
+    <button type="button" id="findPrev" class="icon" aria-label="Previous match"></button>
+    <button type="submit" id="findNext" class="icon" aria-label="Next match"></button>
+    <button type="button" id="findClose" class="icon" aria-label="Close find"></button>
+  </form>
+  <div id="progress" role="progressbar" aria-label="Page loading"></div>
+</header>
+
+<main id="view"></main>
+<div id="suggest" class="overlay" hidden></div>
+
+<nav id="bottom" aria-label="Browser">
+  <button id="back" class="icon" aria-label="Back"></button>
+  <button id="forward" class="icon" aria-label="Forward"></button>
+  <button id="home" class="icon" aria-label="Home"></button>
+  <button id="tabs" class="icon" aria-label="Tabs"><span id="count">1</span></button>
+  <button id="menu" class="icon" aria-label="Menu"></button>
+</nav>
+
+<div id="scrim" hidden></div>
+<section id="sheet" hidden role="dialog" aria-modal="true"></section>
+
+<script src="js/core.js"></script>
+<script src="js/panels.js"></script>
+</body>
+</html>
